@@ -4,11 +4,27 @@ A simple React trivia game built with Vite. The app loads multiple-choice questi
 
 ## Live Demo
 
-Add your GitHub Pages link here after deployment:
-
 ```text
 https://mahinfromspace.github.io/trivia-game/
 ```
+
+## API Used
+
+This project uses the Open Trivia Database API to fetch trivia questions.
+
+API website:
+
+```text
+https://opentdb.com/
+```
+
+API endpoint used in this project:
+
+```text
+https://opentdb.com/api.php?amount=4&type=multiple
+```
+
+The API returns multiple-choice trivia questions, including the correct answer and incorrect answers. The app then mixes the answers and displays them as quiz options.
 
 ## Features
 
@@ -20,6 +36,7 @@ https://mahinfromspace.github.io/trivia-game/
 - Play again option
 - Responsive layout
 - Clean React component structure
+- Questions loaded from an external trivia API
 
 ## Technologies Used
 
@@ -102,6 +119,40 @@ https://mahinfromspace.github.io/trivia-game/
 
 If your repository name is different, update the `base` value in `vite.config.js`.
 
+## Updating the Project on GitHub
+
+After making changes to the code or README file, check the changed files:
+
+```bash
+git status
+```
+
+Add the changed files:
+
+```bash
+git add .
+```
+
+Commit the update:
+
+```bash
+git commit -m "update README and project details"
+```
+
+Push the update to GitHub:
+
+```bash
+git push
+```
+
+If the change affects the live website, deploy again:
+
+```bash
+npm run deploy
+```
+
+For only README changes, `npm run deploy` is not necessary because the README is shown on the GitHub repository page, not inside the live website.
+
 ## Notes
 
-This project was cleaned for portfolio/GitHub use while keeping the original quiz idea and visual style close to the first version.
+This project was cleaned for portfolio and GitHub use while keeping the original quiz idea and visual style close to the first version.
